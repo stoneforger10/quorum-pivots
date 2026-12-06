@@ -1,0 +1,4 @@
+{
+  "members": ["ART", "LIGHT", "SOUND"],
+  "charter": "This is the current gallery charter. ART carries three votes, LIGHT carries two votes, and SOUND carries one vote. A motion passes only if its affirmative votes carry at least four votes in total and SOUND votes in favor. No other member's individual affirmative vote is required."
+}
