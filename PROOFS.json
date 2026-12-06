@@ -1,0 +1,157 @@
+{
+  "network": "StudioNet",
+  "source_commit": "30e43b1fdcd01438407c108878b2da6c0f3078ae",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0xf62Ae7847B0B7583D53e48E9c28AB5c765110229",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [
+        "stoneforger10/quorum-pivots/30e43b1fdcd01438407c108878b2da6c0f3078ae/fixtures/charter.json",
+        "8dbb3354dae38df4d154e1e1c80413e31465d91609aa8a410dfff1a06fdb257e"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x1d009445bf53113c8bb4ce2c0c4b32a20b6379d43f2228ce1a3dc82b4b84a277",
+      "receipt": {
+        "hash": "0x1d009445bf53113c8bb4ce2c0c4b32a20b6379d43f2228ce1a3dc82b4b84a277",
+        "address": "0x9BdDcB05F061Ee9Be1093e746DF3559D4E700aCC",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "compile",
+      "signer": "0xf62Ae7847B0B7583D53e48E9c28AB5c765110229",
+      "nonce": "0x1",
+      "functionName": "compile",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x578565ae97681a1f18e4231a021ce8a47b84943ca909413f554743937774d8eb",
+      "receipt": {
+        "hash": "0x578565ae97681a1f18e4231a021ce8a47b84943ca909413f554743937774d8eb",
+        "address": "0x9BdDcB05F061Ee9Be1093e746DF3559D4E700aCC",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0xf62Ae7847B0B7583D53e48E9c28AB5c765110229",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x9BdDcB05F061Ee9Be1093e746DF3559D4E700aCC",
+  "source": {
+    "address": "0x9BdDcB05F061Ee9Be1093e746DF3559D4E700aCC",
+    "source_match": true,
+    "sha256": "6ca17592881c3407d580d68c61f10bc8f64882c0c655f3a22984284382277db2"
+  },
+  "audit": {
+    "charter": {
+      "members": [
+        "ART",
+        "LIGHT",
+        "SOUND"
+      ],
+      "rule": {
+        "quota": 4,
+        "required": [
+          "SOUND"
+        ],
+        "weights": {
+          "ART": 3,
+          "LIGHT": 2,
+          "SOUND": 1
+        }
+      },
+      "sha256": "8dbb3354dae38df4d154e1e1c80413e31465d91609aa8a410dfff1a06fdb257e",
+      "source": "{\n  \"members\": [\"ART\", \"LIGHT\", \"SOUND\"],\n  \"charter\": \"This is the current gallery charter. ART carries three votes, LIGHT carries two votes, and SOUND carries one vote. A motion passes only if its affirmative votes carry at least four votes in total and SOUND votes in favor. No other member's individual affirmative vote is required.\"\n}\n",
+      "status": "READY",
+      "url": "https://raw.githubusercontent.com/stoneforger10/quorum-pivots/30e43b1fdcd01438407c108878b2da6c0f3078ae/fixtures/charter.json"
+    },
+    "coalitions": [
+      {
+        "missing_required": [
+          "SOUND"
+        ],
+        "weight": 0,
+        "winning": false
+      },
+      {
+        "missing_required": [
+          "SOUND"
+        ],
+        "weight": 3,
+        "winning": false
+      },
+      {
+        "missing_required": [
+          "SOUND"
+        ],
+        "weight": 2,
+        "winning": false
+      },
+      {
+        "missing_required": [
+          "SOUND"
+        ],
+        "weight": 5,
+        "winning": false
+      },
+      {
+        "missing_required": [],
+        "weight": 1,
+        "winning": false
+      },
+      {
+        "missing_required": [],
+        "weight": 4,
+        "winning": true
+      },
+      {
+        "missing_required": [],
+        "weight": 3,
+        "winning": false
+      },
+      {
+        "missing_required": [],
+        "weight": 6,
+        "winning": true
+      }
+    ],
+    "pivots": {
+      "counts": {
+        "ART": 2,
+        "LIGHT": 0,
+        "SOUND": 2
+      },
+      "total": 4,
+      "witnesses": {
+        "ART": [
+          4,
+          6
+        ],
+        "LIGHT": [],
+        "SOUND": [
+          1,
+          3
+        ]
+      }
+    }
+  },
+  "verified": true
+}
